@@ -25,7 +25,7 @@ Open to remote roles.
 
 - [redis-py #4444](https://github.com/redis/redis-py/pull/4444): JSON commands treat `path=None` as the root path instead of failing
 - [Google Cloud Python, BigQuery #18603](https://github.com/googleapis/google-cloud-python/pull/18603): paging no longer sends `startIndex` together with a page token
-- NVIDIA NeMo Agent Toolkit [#2359](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2359), [#2382](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2382) and [#2384](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2384): GitHub tool fixes for label filters, commit and tag links, and a date validator that never ran
+- NVIDIA NeMo Agent Toolkit [#2359](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2359), [#2382](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2382), [#2384](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2384) and [#2525](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2525): GitHub tool fixes for label filters, commit and tag links, a date validator that never ran, and line numbers lost in plain view links
 - [LiteLLM #45992](https://github.com/BerriAI/litellm/pull/45992): malformed Bedrock batch files return a 400 naming the bad line instead of a 500
 - [Microsoft APM #3211](https://github.com/microsoft/apm/pull/3211): nested hook metadata renders as plain JSON
 - [AWS SDK for pandas #3513](https://github.com/aws/aws-sdk-pandas/pull/3513): S3 Vectors defaults the encryption type to KMS when only a KMS key is given
