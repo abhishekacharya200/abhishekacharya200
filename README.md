@@ -21,7 +21,7 @@ Open to remote roles and freelance work.
 | [**vault2okf**](https://github.com/abhishekacharya200/vault2okf) | Converts Obsidian vaults into Open Knowledge Format bundles for AI agents, then validates and repairs them | Published on [PyPI](https://pypi.org/project/vault2okf/), with a GitHub Action and pre-commit hook |
 | [**RAG Gateway**](https://github.com/abhishekacharya200/RAG-Gateway) | Local server that speaks the OpenAI, Anthropic and Gemini APIs, for building and testing RAG apps | Used to run the Production RAG benchmark through local OpenAI compatible endpoints |
 
-### Open source contributions (45 merged)
+### Open source contributions (80+ merged)
 
 **NVIDIA NeMo Agent Toolkit (15)**
 - LlamaIndex: Bedrock `base_url` reaches the boto3 client [#2655](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2655), `top_p` and `seed` are forwarded [#2654](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2654), the OpenAI embedder gets `api_base` [#2653](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2653)
