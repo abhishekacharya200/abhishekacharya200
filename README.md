@@ -9,7 +9,7 @@ Open to remote roles and freelance work.
 
 ### What I'm working on
 
-- **AI and Automation Engineer (intern) at K&A Power:** a document search and Q&A service over about 400 company documents that cut a typical lookup from about an hour to around 2 minutes, a daily tender tracker for ADB, World Bank and AIIB notices, and invoice matching for 1000+ documents a month.
+- **AI and Automation Engineer  at K&A Power:** a document search and Q&A service over about 400 company documents that cut a typical lookup from about an hour to around 2 minutes, a daily tender tracker for ADB, World Bank and AIIB notices, and invoice matching for 1000+ documents a month.
 - **Open source:** 84+ merged pull requests in 23+ projects, including NVIDIA NeMo Agent Toolkit, Microsoft APM, Mozilla any-llm, MTEB, Google Cloud Python and AWS SDK for pandas. Full list below.
 
 ### Featured projects
